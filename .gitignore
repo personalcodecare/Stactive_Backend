@@ -1,0 +1,6 @@
+venv
+.env
+**/__pycache__
+static
+out
+.gdrive_token.json

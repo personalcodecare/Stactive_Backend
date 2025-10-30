@@ -1,0 +1,527 @@
+Sales_Key,Sale Number ,Sale Date,Customer,Product,Type / Grade,Stack,Purchase Price,Sale Price,Containers,Tons ,Price Structure,Margin,Notes,Shipped ,Containers Left ,Sale Status 
+0bcd8587,-A060424-15,6/4/2024,8df9e01c,1er45,Premium,f40d7642,220,415,0,,MT CNF,195,"Was originally 15 fcl
+cancelled and replaced with RF1A6361",,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+44543f56,KAIA071224-5,7/12/2024,13648046,1er45,Economy,3114bd49,0,290,5,,MT CY,290,,5,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+dceee148,KAIA071524-3,7/15/2024,13648046,1er45,Supreme,60b1b570,218,375,3,,MT CNF,157,,3,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f45ea271,-A071524-5,7/15/2024,c4cd3417,1er45,Supreme,60b1b570,218,,5,,,-218,,,,
+0270c4eb,-A071524-15,7/15/2024,528d4124,1er45,Premium,c10e5b1a,220,405,15,,MT CNF,185,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+38aac9ae,-A071524-10,7/15/2024,528d4124,1er45,Premium,719573f3,255,435,10,,MT CNF,180,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+16a7f8e7,KAIA071524-2,7/15/2024,13648046,1er45,Standard,c4f06676,170,310,2,,MT CY,140,,2,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+98467261,-A071524-13,7/15/2024,7692e9db,1er45,Premium,0c26b7e1,0,405,13,,MT CNF,405,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+aca84093,-A072224-10,7/22/2024,528d4124,1er45,Supreme,a643f0a8,258,445,10,,MT CNF,187,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+9235b4d0,-A072224-30,7/22/2024,7692e9db,1er45,Supreme,6138ef09,258,445,32,,,187,,,3,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d90df934,-A072224-10,7/22/2024,93657c00,1er45,Premium,3b489c7a,255,435,10,,MT CNF,180,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c996c12e,-A072224-13,7/22/2024,93657c00,1er45,Premium,8cfd893a,255,435,13,,MT CNF,180,,,2,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f4d4606d,-TM072324-10,7/23/2024,5cd87e36,2ft78,Low Premium,8e5ee1a7,0,405,10,,MT CNF,405,5 August & 5 Early September,,,
+c06c8a8c,-OG072324-15,7/23/2024,5cd87e36,e269f397,Low Premium,f13053a5,0,405,15,,MT CNF,405,"5 Aug, 3 Sep,  3 Oct, & 4 Nov.",,,
+4e957bd8,-ARG072324-30,7/23/2024,5cd87e36,465a5d2c,Export ,13d79102,17,230,30,,MT CNF,213,"Aug, Sep, & October shipment for the first 20.",,,
+f196720a,-A072324-9,7/23/2024,b5353f7e,1er45,Premium,ba33383f,243,435,9,,MT CNF,192,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+efa73dbb,-A072324-4,7/23/2024,b5353f7e,1er45,Premium,5bf4ac48,247,435,4,,MT CNF,188,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+71317629,A072424-14,7/24/2024,bd5f518c,1er45,Standard,9b24581f,198,370,14,,MT CNF,172,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+27c1755b,STC-TM072924-3,7/29/2024,22123edd,2ft78,Low Premium,9c1ec413,258,410,3,,ST CY - No Press,152,Sold 6 no press = 3 fcls equivalent,,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a63267fa,A073024-20,7/30/2024,bd5f518c,1er45,Premium,ac103caa,0,405,20,,MT CNF,405,,0,0,Fri Sep 12 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f46ca1c2,-A073024-6,7/30/2024,b5353f7e,1er45,Premium,5ea878c0,243,435,6,,MT CNF,192,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+92bd679d,KT-A073024-6,7/30/2024,bf15db76,1er45,Supreme,34d1ea9a,258,445,6,,MT CNF,187,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ad020735,KAIA073124-10,7/31/2024,13648046,1er45,Premium,dae85f33,188,320,10,,MT CY,132,,10,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+241a3fc0,KAIA073124-10,7/31/2024,13648046,1er45,Standard,b6674a41,171,275,10,,MT CY,104,,10,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0950e48f,HTF-A080124-25,8/1/2024,8b1b2849,1er45,Supreme,df4c87ad,258,445,25,,MT CNF,187,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f449621e,HTF-A080124-9,8/1/2024,8b1b2849,1er45,Supreme,34d1ea9a,258,445,9,,MT CNF,187,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7aec766a,HTF-A080124-25,8/1/2024,8b1b2849,1er45,Supreme,85beb257,258,445,25,,MT CNF,187,,0,0,Thu Sep 18 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+799ffe70,STC-TC080524-71,8/5/2024,22123edd,f95a8df4,Premium,c525b1d0,168,250,66,,ST CY,82,"was originally 71, reduced to 66 because +/- 5 fcls were lost to flood damage in JW barn",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cac36783,STC-A080524-48,8/5/2024,22123edd,1er45,Supreme,34d1ea9a,258,350,48,,ST CY,92,"Price honored through Dec. 2024
+Sold based on:
+JW1A1096 - 25 containers
+JW1A3526 - 23 containers",,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+aee44c64,STC-A080524-37,8/5/2024,22123edd,1er45,Premium,ac103caa,0,325,37,,ST CY,325,"Price honored through Dec. 2024
+MFF1A6856 - 11 fcls
+NM1A8439 - 11 fcls
+BRF1A2162 - 18 fcls (15)
+
+Was 40 containers, reduced sale to 37 as we use 3 old crop LH on 1st booking.
+
+Used 12 x JSH 1st
+Used 2 x NM 1st
+Used 2 x ST 1st & 2 x CP1st on YCH25169874 to move some for ST**
+I called this BRF to customer.
+Used 1 x ST 1st on NAM7650733",,0,Wed Sep 24 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2f3cc269,KAIA080524-10,8/5/2024,13648046,1er45,Standard,b6674a41,171,275,10,,MT CY,104,,10,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+df8f9c20,KD-A080524-,8/5/2024,1f90e62a,1er45,Dairy,2aa5d14f,175,195,,952,FOB,20,,,0,
+a8955e05,KD-A080524-,8/5/2024,1f90e62a,1er45,Dairy,037c8cf5,231,240,,1025,Delivered,9,,,,
+36d56fdd,HV-A080524-,8/5/2024,42dd2076,1er45,Dairy,ebea4751,200,205,,1000,Delivered,5,,,,
+9debd324,HVD-A080524-,8/5/2024,57788cd5,1er45,Dairy,34ccf411,205,210,,1000,Delivered,5,,,,
+89a46a68,A080524-4,8/5/2024,bd5f518c,1er45,Economy,c4f06676,170,325,4,,MT CNF,155,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+88068670,STC-TM080624-3,8/6/2024,22123edd,2ft78,Low Premium,8e5ee1a7,0,365,3,,ST CY Wrapped,365,,,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+63e8dad3,HTF-A080624-5,8/6/2024,8b1b2849,1er45,Premium,603d4885,219,405,5,,MT CNF,186,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7ce87873,-A080624-10,8/6/2024,8df9e01c,1er45,Supreme,85beb257,258,435,10,,MT CNF,177,,,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d1ecd81b,TKD-A080624-1,8/6/2024,fa8bc308,1er45,Supreme,7e71cf32,243,445,1,,MT CNF,202,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+476776bb,YT-A080624-5,8/6/2024,831fe2cd,1er45,Premium,94159280,220,380,5,,MT CNF,160,August Shipment only,,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7c5e4afc,KMS-A080924-100,8/9/2024,99fdeb77,1er45,Export ,,0,,100,,MT CNF,0,,,,
+88e9c58a,CAS-A080924-10,8/9/2024,93657c00,1er45,Supreme,85beb257,258,440,10,,MT CNF,182,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+79d60420,CAS-A080924-15,8/9/2024,93657c00,1er45,Supreme,34d1ea9a,258,440,15,,MT CNF,182,,,0,Fri Sep 19 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7d619bc8,CAS-A080924-15,8/9/2024,93657c00,1er45,Supreme,a643f0a8,258,440,15,,MT CNF,182,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+bdfadbb7,CAS-A080924-5,8/9/2024,93657c00,1er45,Supreme,df4c87ad,0,440,5,,MT CNF,440,,,,
+70b52290,HS-TM080924-6,8/9/2024,a0dd8fab,2ft78,Low Premium,1755af1e,268,465,6,,MT CNF,197,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c2635634,MTS-A080924-2,8/9/2024,6df201f2,1er45,Premium,db5c00b7,195,395,2,,MT CNF,200,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+40f6e18b,TKD-A081224-2,8/12/2024,fa8bc308,1er45,Premium,db5c00b7,195,390,2,,MT CNF,195,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ae04fbdf,JPN-A081224-45,8/12/2024,8593ded6,1er45,Supreme,0796e4c4,258,0,45,,MT CNF,-258,,,45,
+a9c0626c,JPN-A081324-16,8/13/2024,8593ded6,1er45,Premium,c8fe85c4,205,0,16,,MT CNF,-205,,,,
+9331df85,RR-A081424-,8/14/2024,a3899f25,1er45,Dairy,b0db65f0,0,230,,500,Delivered,230,,,,
+3a13a213,STC-A081624-,8/16/2024,22123edd,1er45,Premium,59113673,235,355,,15,ST CY Wrapped no press,120,,,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2d9aa2d4,KAIA081924-10,8/19/2024,13648046,1er45,Premium,8febec96,190,310,10,,MT CY,120,,10,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a5f3e370,KAIA081924-20,8/19/2024,13648046,1er45,Standard,69405ea9,170,271,20,,MT CY,101,,20,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6eec422a,KAIA081924-10,8/19/2024,13648046,1er45,Standard,b6674a41,171,271,10,,MT CY,100,,10,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7319a56e,-A082124-35,8/21/2024,c4cd3417,1er45,Supreme,d947a2cc,243,395,15,,MT CNF,152,Actually sold at $405 but there is $10 commission for Choe.,,0,
+e3f99ea0,STC-TM082324-10,8/23/2024,22123edd,2ft78,Low Premium,8e5ee1a7,0,365,10,,ST CY,365,,,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2bad0cd3,KT-A082324-7,8/23/2024,bf15db76,1er45,Standard,b6674a41,171,330,7,,MT CNF,159,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+5e0866cd,KT-A082324-15,8/23/2024,bf15db76,1er45,Supreme,a09874e7,243,420,18,,MT CNF,177,Use OC JW 3rd for 1st Container,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+b187bcb5,ATA082724-5,8/27/2024,bd5f518c,1er45,Standard,c6d04c4e,170,330,5,,MT CNF,160,Aug/Sep shipment only,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+b877ea0e,KT-A082924-5,8/29/2024,bf15db76,1er45,Supreme,826e3e49,243,415,5,,MT CNF,172,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+b08164e1,KS-TS083024-5,8/30/2024,750ad8d2,92ebfd7e,Export ,305b8a26,105,295,5,,MT CNF,190,,,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+620aeb88,STC-TM090324-2,9/3/2024,22123edd,2ft78,Low Premium,8e5ee1a7,0,365,2,,ST CY,365,,,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+51100749,P5-A090324-,9/3/2024,56bc5e7c,1er45,Feeder,a25b33d2,138,140,,1700,,2,,,0,Wed Jul 23 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+efd6240f,CH-TM090324-1,9/3/2024,777ec198,2ft78,Export ,8e5ee1a7,0,,1,,,0,,,,
+b3a273ff,JPN-A090324-48,9/3/2024,8593ded6,1er45,Supreme,a09874e7,243,,27,,,-243,,,27,
+475e271f,KTZ-A090424-15,9/4/2024,7692e9db,1er45,Supreme,a09874e7,243,415,15,,MT CNF,172,,,2,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+62c9f114,HTF-A090424-9,9/4/2024,8b1b2849,1er45,Standard,7f826047,171,317,9,,MT CNF,146,$317/MT Mag/$322/MT 1/2 cut,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6c9ccbdd,ATTM090424-15,9/4/2024,bd5f518c,2ft78,Low Premium,8e5ee1a7,0,410,15,,MT CNF,410,,0,1,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1a436f15,JPN-A090624-1,9/6/2024,8593ded6,1er45,Premium,34791922,0,,1,,,0,This was an 2023 JW 3tie 2nd load that we used to finish the last of the 2023 Roth stack.,,,
+fe5a7d83,CAS-A090624-14,9/6/2024,93657c00,1er45,Premium,5ea878c0,243,435,14,,MT CNF,192,,,2,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cb1a92bd,CAS-OA090624-5,9/6/2024,93657c00,fb82ade0,Premium,2c3c19ba,110,410,5,,MT CNF,300,,0,3,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c195193a,CAS-A090624-2,9/6/2024,93657c00,1er45,Premium,9b0facef,210,400,2,,MT CNF,190,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+76e3d5c9,HTF-A090624-20,9/6/2024,8b1b2849,1er45,Supreme,1bce5a21,243,420,20,,MT CNF,177,,0,20,
+9e027af6,KTZ-A091024-19,9/10/2024,7692e9db,1er45,Supreme,d947a2cc,243,420,19,,MT CNF,177,,,13,
+8bb3940b,KTZ-A091024-11,9/10/2024,7692e9db,1er45,Supreme,d8f58947,243,420,11,,MT CNF,177,,,3,
+32f27707,CAS-A091024-3,9/10/2024,93657c00,1er45,Supreme,34791922,268,440,3,,MT CNF,172,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+327c1b98,CAS-A091024-5,9/10/2024,93657c00,1er45,Supreme,0deb6610,268,440,5,,MT CNF,172,Actually 4.5 reserved,0,1,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d8561302,CAS-A091024-7,9/10/2024,93657c00,1er45,Low Premium,dc32ffc2,185,317,7,,MT CNF,132,,,7,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+224ef89a,CAS-A091024-20,9/10/2024,93657c00,1er45,Supreme,d947a2cc,0,410,20,,MT CNF,410,,,,
+f87dfaa3,MTS-TM091024-6,9/10/2024,6df201f2,2ft78,Premium,1755af1e,268,460,6,,MT CNF,192,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+aeca2aec,GS-A091024-3,9/10/2024,19942fbd,1er45,Supreme,34791922,268,440,3,,MT CNF,172,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+e816c146,GS-A091024-6,9/10/2024,19942fbd,1er45,Supreme,0deb6610,268,440,6,,MT CNF,172,,,-2,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+9d09b477,-A091724-12,9/17/2024,8df9e01c,1er45,Premium,9b0facef,210,370,12,,MT CY,160,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7087291a,-A091724-10,9/17/2024,8df9e01c,1er45,Premium,bb28cb3f,0,370,10,,MT CY,370,,,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2f5cb9e8,-A091724-23,9/17/2024,8df9e01c,1er45,Premium,efbaa048,220,375,23,,MT CY,155,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d98627f9,ATS-A091724-11,9/17/2024,59fb9217,1er45,Standard,746c060e,0,320,11,,MT CNF,320,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+9ff24329,ATS-A091724-5,9/17/2024,59fb9217,1er45,Standard,c9c12665,173,320,5,,MT CNF,147,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+fe1cc25d,ATS-A091724-6,9/17/2024,59fb9217,1er45,Standard,dbd60512,173,320,6,,MT CNF,147,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ef793237,ATS-A091724-3,9/17/2024,59fb9217,1er45,Standard,be7322fb,173,320,4,,MT CNF,147,,,1,Wed Sep 10 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f7a3f89e,ATS-A091724-7,9/17/2024,59fb9217,1er45,Standard,4fe95521,0,325,7,,MT CNF,325,,,2,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+512c3a5e,ATS-A091724-5,9/17/2024,59fb9217,1er45,Standard,9ec72e8e,0,325,5,,MT CNF,325,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f4e05875,ATS-A091724-3,9/17/2024,59fb9217,1er45,Standard,2fba68a1,196,325,3,,MT CNF,129,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+e7dae853,ATS-A091724-3,9/17/2024,59fb9217,1er45,Standard,1670f941,0,325,3,,MT CNF,325,,,,
+082d892c,ATS-A091724-5,9/17/2024,59fb9217,1er45,Standard,7ff59487,0,325,5,,MT CNF,325,,,,
+610fb9ad,ATS-A091724-11,9/17/2024,59fb9217,1er45,Standard,0bb1ba91,168,320,11,,MT CNF,152,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+17e9bc6a,ATS-A091724-11,9/17/2024,59fb9217,1er45,Standard,7f826047,171,320,11,,MT CNF,149,,,,
+7c573ab5,ATS-A091724-13,9/17/2024,59fb9217,1er45,Standard,f71f3dcd,171,320,13,,MT CNF,149,,,,
+75e4fa7e,ATS-A091724-17,9/17/2024,59fb9217,1er45,Standard,24ad5c11,171,320,17,,MT CNF,149,,,,
+42035871,ATS-A091724-24,9/17/2024,59fb9217,1er45,Standard,191b9aa0,171,320,24,,MT CNF,149,,,,
+9cb6d817,CAS-A091724-10,9/17/2024,93657c00,1er45,Supreme,826e3e49,243,410,10,,MT CNF,167,,,0,Fri Sep 19 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+348db136,HS-TM091724-6,9/17/2024,a0dd8fab,2ft78,Premium,4ee186ee,268,465,6,,MT CNF,197,,0,-1,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+be274c1f,STC-A091924-2,9/19/2024,22123edd,1er45,Supreme,5d52bebf,215,0,2,,ST CY,-215,,,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+56b98865,KAIA092024-10,9/20/2024,13648046,1er45,Premium,8febec96,190,304,10,,MT CY,114,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a2e6cf81,KAIA092024-10,9/20/2024,13648046,1er45,Standard,b6674a41,171,267,10,,MT CY,96,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+393aed3c,KAIA092024-20,9/20/2024,13648046,1er45,Standard,f71f3dcd,171,267,20,,MT CY,96,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c5895d68,MTS-A092024-4,9/20/2024,6df201f2,1er45,Premium,b51605d3,0,370,10,,MT CNF,370,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7225199b,MTS-A092024-3,9/20/2024,6df201f2,1er45,Supreme,d947a2cc,243,420,3,,MT CNF,177,,,,
+1376aa4e,KT-A092424-4,9/24/2024,bf15db76,1er45,Standard,717ef83d,168,305,4,,MT CNF,137,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+93177644,KT-A092424-8,9/24/2024,bf15db76,1er45,Standard,fc8ce0d7,168,305,8,,MT CNF,137,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8e55252b,KT-A092424-8,9/24/2024,bf15db76,1er45,Standard,a86c3097,168,305,8,,MT CNF,137,,,1,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8c807b7a,KT-A092424-4,9/24/2024,bf15db76,1er45,Standard,b5dcdc7a,0,305,4,,MT CNF,305,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cb8bf5c3,KT-A092424-5,9/24/2024,bf15db76,1er45,Standard,a8c30706,0,305,5,,MT CNF,305,,,1,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0f59dc7c,KT-A092424-21,9/24/2024,bf15db76,1er45,Standard,69405ea9,170,305,25,,MT CNF,135,Need to assign 4 more fcls,,2,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a4564bd4,TKD-A092424-3,9/24/2024,fa8bc308,1er45,Premium,8febec96,190,370,3,,MT CNF,180,,,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ae7e405c,YT-A092424-15,9/24/2024,831fe2cd,1er45,Premium,f40d7642,220,355,15,,MT CNF,135,SOLD AS PREM 1st - Idea is ST or VF,,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+91ad9880,KTZ-A093024-6,9/30/2024,7692e9db,1er45,Supreme,b45615f3,243,430,8,,MT CNF,187,"Assigned first 5, need 3 more.",,3,
+6acfb23b,RDY-A093024-1,9/30/2024,6809dda4,1er45,Supreme,07cb8de1,243,0,1,,FOB,-243,,,,
+fc5c4692,HS-A093024-6,9/30/2024,a0dd8fab,1er45,Supreme,826e3e49,243,415,6,,MT CNF,172,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+5dd63f65,KD-A093024-,9/30/2024,1f90e62a,1er45,Supreme,1f79d06a,215,240,,560,,25,,,0,
+162d320c,KAIA100724-10,10/7/2024,13648046,1er45,Standard,24ad5c11,171,267,10,,MT CY,96,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6b406a99,KAIA100724-10,10/7/2024,13648046,1er45,Standard,009f0f65,0,267,10,,MT CY,267,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+570b9ca0,ATA101124-19,10/11/2024,bd5f518c,1er45,Low Premium,0e59da07,196,365,19,,MT CNF,169,,0,19,
+f42237c4,ATA101124-12,10/11/2024,bd5f518c,1er45,Low Premium,56e0e079,0,365,12,,MT CNF,365,,0,0,Wed Aug 20 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0aa84dc8,WFL-A101224-,10/12/2024,477f3e9f,1er45,Standard,5594532c,0,190,,1725,Delivered & unloaded,190,"Sold Based on JSH Organic and conventional 3rd at Shields, JSH Organic 4th @ Shields, & BRF 3rd stacked at Laurant.",0,0,
+92b62b9f,GRIND-A101824-10,10/18/2024,c1f2631e,1er45,Export ,c0b31ea5,0,0,10,,,0,,0,10,
+0ccd474d,KAIA102124-4,10/21/2024,13648046,1er45,Premium,87835528,170,299,4,,MT CY,129,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+11be579c,KAIA102124-5,10/21/2024,13648046,1er45,Premium,4577b525,170,299,5,,MT CY,129,,1,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+064b12cb,KAIA102124-7,10/21/2024,13648046,1er45,Premium,a3052417,170,299,7,,,129,,1,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cfd8a812,KAIA102124-3,10/21/2024,13648046,1er45,Premium,b829c72c,0,299,3,,,299,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6f2faba7,KAIA102124-10,10/21/2024,13648046,1er45,Standard,b780833c,170,266,10,,MT CY,96,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+fa54cc40,KAIA102124-8,10/21/2024,13648046,1er45,Standard,eebdb10c,170,266,8,,MT CY,96,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1039e22e,RR-A102124-,10/21/2024,a3899f25,1er45,Feeder,e127acf3,160,150,,455,,-10,,0,0,
+211f4b21,STC-TM102424-15,10/24/2024,22123edd,2ft78,Low Premium,b6f03342,190,310,10,,ST CY,120,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a19b0fdd,STC-A102424-2,10/24/2024,22123edd,1er45,Premium,563e0d90,185,280,2,,STCY,95,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+27a12fcf,DBD-A102524-,10/25/2024,599ef160,1er45,Dairy,6daf7354,178,190,,,,12,,0,0,
+dbabea4d,TKD-A102924-6,10/29/2024,fa8bc308,1er45,Premium,8febec96,190,350,15,,MT CNF,160,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+05e0d4b9,ATA102924-7,10/29/2024,bd5f518c,1er45,Low Premium,dc32ffc2,185,350,7,,MT CNF,165,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+74ce273b,ATA102924-10,10/29/2024,bd5f518c,1er45,Low Premium,1c83f8d2,0,350,10,,MT CNF,350,,0,10,
+3aafd30a,ATTM102924-4,10/29/2024,bd5f518c,2ft78,Low Premium,27d2bcba,240,420,3,,MT CNF,180,Was originally 4 fcl but was reduced to 3 fcl due to high sort.,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+790adc41,ATA102924-13,10/29/2024,bd5f518c,1er45,Premium,82965c53,215,380,13,,MT CNF,165,,0,13,
+ab444a4d,KAIA110424-99,11/4/2024,13648046,1er45,Standard,a2f520d2,0,268,99,,MT CY,268,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+000ff772,STC-A110524-30,11/5/2024,22123edd,1er45,Standard,0bb1ba91,168,0,30,,ST CY,-168,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f0085420,STC-A110524-10,11/5/2024,22123edd,1er45,Premium,8febec96,190,0,10,,ST CY,-190,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f2e35596,YT-A110524-3,11/5/2024,831fe2cd,1er45,Premium,27cf64f2,185,0,3,,MT CNF,-185,,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+fc1c0b68,JPN-A110624-1,11/6/2024,8593ded6,1er45,Premium,c0b31ea5,0,0,1,,MT CNF,0,,0,0,
+c37e5e03,STC-A110724-3,11/7/2024,22123edd,1er45,Premium,2e41529c,247,,3,,,-247,"6 fcls of No Press
+
+After YCH25168841 there is only 1/2 fcl left to ship (1 no press)
+
+Shipped 4 as of 4/11/25
+540476511 was .5 not 1",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1d810bc9,KD-A111324-,11/13/2024,1f90e62a,1er45,Dairy,cbadd936,0,240,,486,Delivered,240,,0,0,
+8e214abf,KD-A111424-,11/14/2024,1f90e62a,1er45,Dairy,51879f29,229,240,,703,Delivered,11,,0,0,
+9df30bf5,KD-A111424-,11/14/2024,1f90e62a,1er45,Dairy,2632f350,278,240,,1407,Delivered,-38,,0,0,
+292d8601,-A111524-6,11/15/2024,8df9e01c,1er45,Premium,27cf64f2,185,350,6,,MT CY,165,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8b3eca25,-A111524-5,11/15/2024,8df9e01c,1er45,Standard,6e1581de,168,280,55,,MT CY,112,"Standard hay with appearance similar to PHC3A7744, Green color like China standard type.",0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+942120b5,KAIA111524-9,11/15/2024,13648046,1er45,Standard,f4403842,170,268,9,,MT CY,98,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7b2bce49,KAIA111524-12,11/15/2024,13648046,1er45,Standard,87889ee0,170,268,12,,MT CY,98,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+b79e0f68,KAIA111524-6,11/15/2024,13648046,1er45,Standard,809008c4,170,268,6,,MT CY,98,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c1e0e26f,KAIA111524-13,11/15/2024,13648046,1er45,Standard,a2c3ff6e,170,268,13,,MT CY,98,,13,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+55dad224,CAS-TM111524-25,11/15/2024,93657c00,2ft78,Low Premium,67ce9ffd,0,350,25,,MT CNF,350,,0,1,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+b2cb74c8,SDH-TM111524-,11/15/2024,2a4b5814,2ft78,Low Premium,150fdc64,210,210,,60,,0,,0,0,
+7f3dc034,YT-A120224-5,12/2/2024,831fe2cd,1er45,Export ,27c85b91,0,0,5,,MT CNF,0,"3x40 Non 1st Premium 1/2 cut Wrap  $355/MT (includes Wrap)
+2x40 Standard 1/2 cut Wrap $305/MT (includes Wrap)
+Est cut off is 1/7 -RICEQW041700",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+162c8cfb,YT-A120224-3,12/2/2024,831fe2cd,1er45,Premium,27c85b91,0,0,3,,MT CNF,0,"RICF06216500
+3 x Premium 1st Mag Bale",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+bc4f9292,ATA120224-15,12/2/2024,bd5f518c,1er45,Standard,f7289add,170,305,19,,MT CNF,135,"Lower color standard
+first 2 assigned are 3A6370
+2 x GLW 4th
+2 x CLL4A1785
+2 x CF2A1808
+1x NM3A4603
+
+5 x LF #34 3rd & 4th
+=13 ---- Need 6 more
+1 x 3rd on RICFH0100600",2,9,
+25200559,ATA120224-15,12/2/2024,bd5f518c,1er45,Low Premium,c6d04c4e,170,320,27,,MT CNF,150,LP,1,11,
+82f7407c,ATA120424-1,12/4/2024,bd5f518c,1er45,Low Premium,d8c02f2c,170,330,6,,MT CNF,160,"LP / Spot sales so far
+3rd container was LF Prem & LP Mix INV
+4th was NM2A4680",1,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+060dd8a0,-A121024-5,12/10/2024,b5353f7e,1er45,Premium,59645fd2,268,435,5,,MT CNF,167,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ec56f84e,STC-A121324-12,12/13/2024,22123edd,1er45,Premium,e82c26dc,180,,12,,ST CY,-180,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1b36589e,-A121724-3,12/17/2024,8df9e01c,1er45,Premium,27cf64f2,185,350,3,,MT CY Spot,165,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c2d6300f,YT-A122424-5,12/24/2024,831fe2cd,1er45,Premium,27c85b91,0,0,5,,MT CNF,0,"2 x Prem 1st Spot
+3 x Prem 2nd Spot
+1/2/25 Cut off - DALA93318900",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+dd41e60b,STCA122724-40,12/27/2024,22123edd,1er45,Supreme,0966c8d3,228,310,40,,ST CY,82,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f89dbf20,HTFA123024-9,12/30/2024,8b1b2849,1er45,Standard,8e15365c,160,307,11,,MT CNF,147,,0,1,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+492c6e1b,JKF-1-A-3063-24-6,1/2/2025,13648046,1er45,Standard,300d3375,0,266,6,,MT CY,266,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+77684de8,JKF-2-A-5584-24-8,1/2/2025,13648046,1er45,Standard,489aa3a0,0,266,8,,MT CY,266,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ecd75cff,JKF-4-A-9692-24-4,1/2/2025,13648046,1er45,Standard,b37c3e24,0,266,4,,MT CY,266,Use extra FKF INV,4,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+feed6f5d,DKF-4-A-8555-24-10,1/2/2025,13648046,1er45,Standard,6770ec2b,150,266,10,,MT CY,116,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+e81adbc6,DKF-2-A-1233-24-6,1/2/2025,13648046,1er45,Standard,a96f2533,150,266,6,,MT CY,116,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2fe288e0,DKF-2-A-2739-24-9,1/2/2025,13648046,1er45,Standard,77277b35,150,266,9,,MT CY,116,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2d05ac3a,STC-ZF1A395124-2,1/9/2025,22123edd,1er45,Premium,6614e5fb,230,355,15,,STCY,125,"YC Material - ""spot sales""",0,0,Thu Jul 31 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c882fc1f,AT-BRAF-1-PRG-6847-24-60,1/9/2025,bd5f518c,4se322f,Export ,8509d494,0,100,60,,MT CNF,100,Monthly Sales,0,16,Thu Sep 11 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+45b57399,KAI-CLL-1-A-2819-24-7,1/13/2025,13648046,1er45,Standard,c2107f77,165,266,7,,MT CY,101,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8696479c,KAI-TB-1-A-1508-24-7,1/13/2025,13648046,1er45,Standard,0a1c97a6,0,166,7,,MT CY,166,MT CY,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1be28461,KAI-CWF-1-A-1862-24-9,1/13/2025,13648046,1er45,Standard,07d9d3f4,168,266,9,,MT CY,98,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+75580dcc,KAI-CLL-2-A-2434-24-6,1/13/2025,13648046,1er45,Standard,73a4684f,165,266,6,,MT CY,101,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+c8d93642,KAI-TB-4-A-3688-24-5,1/13/2025,13648046,1er45,Standard,36ee5b1e,0,266,5,,MT CY,266,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f54e9408,KAI-TB-3-A-8201-24-4,1/13/2025,13648046,1er45,Standard,20d88391,168,266,4,,MT CY,98,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+18a1e9f2,KAI-FKF-1-A-5105-24-19,1/13/2025,13648046,1er45,Standard,c5f17e00,165,266,19,,MT CY,101,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+662ef03f,JPN-JM-2-A-316-24-21,1/15/2025,8df9e01c,1er45,Supreme,6c2bcf2f,0,436,36,,MT CY,436,This was Kawayo's 21 fcls of JM21759 (2023 crop) that was converted to 2024 1st cutting (Used RF 1st stack to sell) Plan to use JW 3rd to fulfill.,0,15,
+7dd1e26c,STC-JW3A7202-C-24-60,1/16/2025,22123edd,1er45,Supreme,0966c8d3,228,315,60,,,87,"ST CY
+
+6408490090 (10) used:
+3 x DM
+3 x ZF
+2 x JW
+1 x JM
+
+6408490760 (15) used:
+3 x DM
+4 x ZF
+4 x JW
+2 x JM
+
+6408490800 & 2037406780 (20 used)
+Need 5 more
+5 x DM
+7 x ZF
+2 x JW
+2 x JM
+
+6408487050 (15)
+2 x JM
+5 x ZF",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1bca700a,AT-CLL-4-A-1985-24-5,1/17/2025,bd5f518c,1er45,Standard,dfa15955,165,320,5,,MT CNF,155,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a9c075ba,KAI-JSH-3-A-4509-24-1,1/21/2025,13648046,1er45,Standard,f4434d02,0,0,1,,MT CY,0,,1,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+5d5959d8,STC-HDF-2-OG-1541-24-1,1/22/2025,22123edd,e269f397,Low Premium,4a12b0d6,200,0,2,,ST CY,-200,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6debfcee,STC-JM1A185624-22,1/23/2025,22123edd,1er45,Supreme,7ec4e3a1,243,326,29,,ST CY,83,"Pedro - Plan to use CV 3rd
+
+Was originally 22, added 7 for overship.",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+62953192,STC-ZF1A395124-27,1/23/2025,22123edd,1er45,Supreme,6614e5fb,230,326,31,,ST CY,96,"Pedro reserved but price is not set.
+Plan to use CV 3rd?",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a5e6f896,YT-BRF-1-A-8853-SPOT-4,1/23/2025,831fe2cd,1er45,Export ,27c85b91,0,0,4,,MT CNF,0,"RICETA290300
+3 x CV Prem. 2nd
+1 x Standard",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+33406f21,YT-BRF-1-A-8853-SPOT-3,1/23/2025,831fe2cd,1er45,Export ,27c85b91,0,0,5,,MT CNF,0,"RICF29910400
+1 x Prem. 1st Mag Bale
+3 x LH11641 wrap
+1 x LH11641 bulk",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f1003fd3,GS-RF2A1603-24-3,1/27/2025,19942fbd,1er45,Supreme,285ffbb9,268,440,5,,MT CNF,172,,0,0,Thu Sep 18 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f7a39273,YT-DKF-1-A-8981-24-,1/28/2025,831fe2cd,1er45,Standard,9f0a4f4e,150,325,3,,MT CNF,175,,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+,,,,,,,,,,,,,,,,
+b8b2912f,RR-GR-1-A-3963-24-,1/29/2025,a3899f25,1er45,Dairy,82ef9ad2,166,0,,68,Delivered,-166,,0,0,
+91aa7d71,STC-BRF-1-A-8853-SPOT-2,1/30/2025,22123edd,1er45,Export ,27c85b91,0,0,2,,ST CY,0,"1 x GR1A3963 
+1 x LH11641",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2c6a7ca4,STC-BRF-1-A-8853-SPOT-60,1/31/2025,22123edd,1er45,Low Premium,27c85b91,0,275,60,,ST CY,275,HKG & China Horse for 2025 Calendar Year,0,59,
+c6f8691a,TKD-JW-1-A-7464-24-1,2/7/2025,fa8bc308,1er45,Supreme,df4c87ad,258,0,1,,MT CNF,-258,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1a3aa569,YT-BRF-1-A-8853-SPOT-3,2/7/2025,831fe2cd,1er45,Premium,27c85b91,0,0,3,,MT CNF,0,Premium 1st,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+220f18d5,YT-BRF-1-A-8853-SPOT-3,2/13/2025,831fe2cd,1er45,Export ,27c85b91,0,0,3,,MT CNF,0,"2 x NF Prem @ $355
+1 x NF STD @ $305",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+880a8178,KAI-JGF-2-A-4384-24-23,2/20/2025,13648046,1er45,Standard,1dc4d6f1,0,267,23,,MT CY,267,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+b045a591,KAI-SHC-2-A-7239-24-16,2/20/2025,13648046,1er45,Standard,99f6ca14,167,269,16,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+49db130f,KAI-SHC-2-A-3754-24-17,2/20/2025,13648046,1er45,Standard,cb37590f,160,269,17,,MT CY,109,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7eeda97d,KAI-SHC-2-A-7874-24-18,2/20/2025,13648046,1er45,Standard,415f9d57,160,269,18,,MT CY,109,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2075cec4,KT-NM-2-A-9241-24-5,2/27/2025,bf15db76,1er45,Standard,e571a9ff,170,305,5,,MT CNF,135,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+34275642,KT-LF-4-A-4608-24-6,2/27/2025,bf15db76,1er45,Standard,76ddb614,170,305,6,,MT CNF,135,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d952f639,KT-LF-4-A-7781-24-3,2/27/2025,bf15db76,1er45,Standard,c7ccdbf0,170,305,3,,MT CNF,135,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+21893ccf,STC-JW-2-A-5352-24-40,2/27/2025,22123edd,1er45,Supreme,d8f58947,243,312,40,,ST CY,69,"NAM7557113 Used:
+5 x JM
+4 x ZF
+
+NAM7557307 Used:
+5 x JM
+4 x ZF
+
+NAM7557261 Used:
+6 x JM
+Need 3 more JW or ZF",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+14d1b7e3,STC-KWF-3-A-9703-24-40,2/27/2025,22123edd,1er45,Standard,84ee7068,160,245,40,,ST CY,85,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cbb5e633,HVD-VF-3-A-8519-24-,3/3/2025,57788cd5,1er45,Dairy,fd8ca943,190,170,,275,,-20,,0,0,
+e4e0b4f2,KD-JW-3-A-3170-24-,3/7/2025,1f90e62a,1er45,Dairy,b45615f3,243,240,,135,Delivered,-3,3 Loads of KO Dairy & the JW 3rd load from the crash.,0,0,
+64c97409,DBD-RKL-3-A-690-24-,3/11/2025,599ef160,1er45,Dairy,130163d8,208,215,,1500,Delivered,7,7 Loads of KO From GFI,0,0,
+8490eee5,HTF-GLW-4-A-5532-24-7,3/13/2025,8b1b2849,1er45,Standard,3f5eec94,160,307,7,,MT CNF,147,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+01a6265e,KAI-NM-3-A-8886-24-6,3/17/2025,13648046,1er45,Standard,00c69d0d,170,272,6,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1f1d81da,KAI-CAG-4-A-4221-24-4,3/17/2025,13648046,1er45,Standard,750faf43,170,272,4,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+275f7674,KAI-NM-2-A-9241-24-5,3/17/2025,13648046,1er45,Standard,e571a9ff,170,272,5,,MT CY,102,This was pressed in HQH but not shipped,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7328819b,KAI-NM-2-A-349-24-7,3/17/2025,13648046,1er45,Standard,c71f4ed2,170,272,7,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+f0d114c3,KAI-NM-3-A-4603-24-11,3/17/2025,13648046,1er45,Standard,a3c9ca2b,170,272,11,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d4a7dd85,KAI-LF-4-A-4608-24-11,3/17/2025,13648046,1er45,Standard,76ddb614,170,272,11,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0c678fd3,KAI-LF-4-A-7781-24-4,3/17/2025,13648046,1er45,Standard,c7ccdbf0,170,272,4,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7b2afff6,KAI-LF-4-A-8016-24-5,3/17/2025,13648046,1er45,Standard,dfebdee8,170,272,5,,MT CY,102,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0353c3e5,KAI-NM-2-A-877-24-10,3/17/2025,13648046,1er45,Premium,6c8587d2,200,300,10,,MT CY,100,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6a71d903,AT-RIH-1-A-4279-24-15,3/21/2025,bd5f518c,1er45,Standard,b0691cf3,0,305,15,,MT CNF,305,,0,15,
+f3dcb40e,AT-ME-1-A-553-24-10,3/25/2025,bd5f518c,1er45,Standard,2033b664,0,305,10,,MT CNF,305,,0,10,
+1c4124ba,-LF-2-A-2667-24-6,3/25/2025,8df9e01c,1er45,Premium,622f6524,200,350,6,,MT CY,150,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a71d36cb,KAI-NM-2-A-4680-24-17,3/26/2025,13648046,1er45,Low Premium,1c83f8d2,185,277,17,,MT CY,92,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+bd42f4d8,CAS-TD-2-A-5362-24-3,3/28/2025,93657c00,1er45,Premium,8d0a25ee,0,435,4,,MT CNF,435,"Wanted really green 2nd / 3rd with big stem.
+TD 3rd at BG Pocket barns?",0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+a20b3fac,YT-BRF-1-A-8853-SPOT-5,4/2/2025,831fe2cd,1er45,Export ,27c85b91,0,0,5,,MT CNF,0,"4 x Prem non first
+1 x STD non first",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8b05c121,YT-BRF-1-A-8853-SPOT-3,4/2/2025,831fe2cd,1er45,Export ,27c85b91,0,0,3,,MT CNF,0,"2 x 1st Prem
+1 x 2nd Prem",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8d3ee922,AT-LF-2-A-2667-24-5,4/8/2025,bd5f518c,1er45,Premium,622f6524,200,330,5,,MT CNF,130,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+543bd4cc,AT-NM-2-A-877-24-5,4/8/2025,bd5f518c,1er45,Premium,6c8587d2,200,330,5,,MT CNF,130,,0,4,
+25b34b64,KT-LF-4-A-4433-24-13,4/8/2025,bf15db76,1er45,Standard,f4403842,170,305,13,,MT CNF,135,,0,1,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+16e290bc,HTF-TD-2-TM-7363-24-,4/10/2025,8b1b2849,2ft78,Low Premium,5065fe63,238,385,10,,MT CNF,147,,0,7,
+3d29e263,YT-BRF-1-A-8853-SPOT-5,4/16/2025,831fe2cd,1er45,Export ,27c85b91,0,0,5,,MT CNF,0,"2 x 1st Premium
+3 x 2nd Premium",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+85b71877,SDH-BJH2OG5132-24-,4/23/2025,2a4b5814,e269f397,Premium,346d0618,235,250,,152,Price is loaded in intermodal container,15,,0,0,
+718bd716,SDH-TD-2-TM-1747-24-,4/23/2025,2a4b5814,2ft78,Low Premium,2de2fb0c,240,245,,148,Price is load on FB truck,5,,0,0,
+550f0912,STC-BRF-1-A-8853-SPOT-2,4/24/2025,22123edd,1er45,Low Premium,27c85b91,0,250,2,,ST CY,250,20CP / 150 RFV Standard,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2124ea40,YT-BRF-1-A-8853-SPOT-6,5/1/2025,831fe2cd,1er45,Export ,27c85b91,0,0,6,,MT CNF,0,"1 x CV Premium
+5 x 2nd Premium",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d09b4166,STC-BRF-1-A-8853-SPOT-10,5/1/2025,22123edd,1er45,Standard,27c85b91,0,250,10,,ST CY,250,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+641549fc,KD-JW-2-A-3245-24-,5/2/2025,1f90e62a,1er45,Dairy,a09874e7,243,0,,,,-243,,0,0,
+bd33e10d,STC-JW-1-A-9043-24-23,5/5/2025,22123edd,1er45,Supreme,0796e4c4,258,326,23,,ST CY,68,"This stack was not ""sold"" to Pedro.
+Using this stack number for over shipment of CV 1st",0,9,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0fdda2e8,STC-KWF-3-A-9703-24-3,5/6/2025,22123edd,1er45,Standard,84ee7068,160,245,3,,ST CY,85,"Was pressed for China, sold to Taiwan when China cancelled",0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+4a000d4e,CAS-DDG-2-A-9999-24-10,5/17/2025,93657c00,1er45,Low Premium,746c060e,0,320,10,,MT CNF,320,Planned to use HDF or MFF,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+8b4c73cb,YT-NM-1-A-7837-24-3,5/22/2025,831fe2cd,1er45,Export ,f33ebfa1,165,347,3,,MT CNF,182,,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+3de9cd62,YT-BRF-1-A-8853-SPOT-5,5/23/2025,831fe2cd,1er45,Export ,27c85b91,0,0,5,,MT CNF,0,"2 x Prem 1st Mag - $355
+3 x Prem 2nd 1/2 cut - $355",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+34453a35,DBD-GRH1A8954-25-,6/2/2025,599ef160,1er45,Dairy,c5c2dbbc,105,170,,81.25,,65,,0,0,
+82cfdddc,STC-NM-2-A-877-24-15,6/5/2025,22123edd,1er45,Premium,6c8587d2,200,280,15,,MT CY,80,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+0005076a,STC-JW-2-A-5352-24-15,6/5/2025,22123edd,1er45,Supreme,d8f58947,243,315,15,,MT CY,72,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cc92ec75,YT-BRF-1-A-8853-SPOT-4,6/6/2025,831fe2cd,1er45,Export ,27c85b91,0,0,4,,MT CNF,0,"3 x 2nd Prem.
+1 x 2nd Standard",0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+863facb1,YT-HDF-1-A-4630-24-12,6/10/2025,831fe2cd,1er45,Premium,52d2d51d,0,355,12,,MT CNF,355,Shipment by end of August,0,2,Fri Sep 19 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+e0f7626d,KAI-DHF1A5559-25-18,6/19/2025,13648046,1er45,Premium,cf620041,175,289,18,,MT CY,114,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7dec52f9,KAI-THF1A3723-26-5,6/19/2025,13648046,1er45,Export ,6a8133a3,183,289,5,,MT CY,106,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+324267c0,KAI-THF1A4180-25-10,6/19/2025,13648046,1er45,Export ,cb610781,183,289,10,,MT CY,106,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+51d2c7f8,KAI-THF1A9477-25-4,6/19/2025,13648046,1er45,Export ,134d7174,183,289,4,,MT CY,106,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+2a1fe296,KAI-THF1A5163-25-8,6/19/2025,13648046,1er45,Export ,458d1d9b,183,289,8,,MT CY,106,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+631d96fe,AT-LF-3-A-2289-24-3,6/19/2025,bd5f518c,1er45,Standard,231565d4,160,305,3,,MT CNF,145,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+d74ca963,AT-MFF-3-A-9974-24-6,6/19/2025,bd5f518c,1er45,Low Premium,563e0d90,185,320,6,,MT CNF,135,,0,6,
+91ce4bc7,-BHF1A6684-25-6,6/21/2025,528d4124,1er45,Premium,36139772,187,385,6,,MT CNF,198,"End of AUG ETD, Prompt",0,6,
+33172c56,STC-BJN1A6586-25-8,6/24/2025,22123edd,1er45,Premium,047308b2,167,260,8,,ST CY,93,,0,0,Fri Jul 25 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+05abb572,YT-BRF-1-A-8853-SPOT-3,6/24/2025,831fe2cd,1er45,Export ,27c85b91,0,0,2,,MT CNF,0,,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+90613093,STC-JW-1-A-9043-24-10,6/26/2025,22123edd,1er45,Supreme,0796e4c4,258,330,10,,ST CY,72,,0,10,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+9cb44f08,DBD-AP1A7394-24-,6/30/2025,599ef160,1er45,Dairy,4aae54c8,180,195,,575,Delivered,15,,0,0,
+1ebd4004,KS-LWF2A3770-25-10,7/4/2025,750ad8d2,1er45,Standard,09a8c29e,0,325,10,,MT CNF,325,,0,0,Fri Sep 19 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+968c8390,KS-LWF2A6796-25-10,7/4/2025,750ad8d2,1er45,Standard,60d3cbb8,0,325,10,,MT CNF,325,,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ec7deff0,KS-PHC2A9971-25-10,7/4/2025,750ad8d2,1er45,Standard,c72261c5,0,325,10,,MT CNF,325,,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+32431956,KS-PHC2A7065-25-5,7/4/2025,750ad8d2,1er45,Premium,26c9657e,0,330,5,,MT CNF,330,,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+ac66362d,KS-PHC2A2437-25-5,7/4/2025,750ad8d2,1er45,Premium,b9e7e27a,0,335,5,,MT CNF,335,#ERROR!,0,5,
+9de41623,KS-LWF2A5198-25-5,7/4/2025,750ad8d2,1er45,Premium,3a1c1b25,0,335,5,,MT CNF,335,,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+6ae50e9d,HTF-VF1A2594-25-14,7/14/2025,528d4124,1er45,Premium,9441163c,210,395,14,,MT CNF,185,,0,14,
+ea082305,CAS-LH2A3608-25-,7/14/2025,93657c00,1er45,Premium,ecedf570,0,421,11,,MT CNF,421,,0,11,
+ec6293f0,CAS-TD1A7110-25-1,7/14/2025,93657c00,1er45,Premium,9e7d94a2,0,421,1,,MT CNF,421,,0,1,
+c8198089,KT-LWF2A1982-25-10,7/14/2025,bf15db76,1er45,Standard,173a6cd5,0,310,10,,MT CNF,310,,0,6,
+1fac35b4,KT-LWF2A5926-25-10,7/14/2025,bf15db76,1er45,Standard,e089b532,0,310,10,,MT CNF,310,,0,10,
+ba032c4c,KAI-PHC1A1009-25-10,7/14/2025,13648046,1er45,Premium,40009643,188,299,10,,MT CY,111,,0,5,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+34b158f7,KAI-LWF2A3221-25-14,7/14/2025,13648046,1er45,Standard,61713d23,0,288,14,,MT CY,288,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+804fc631,KAI-LWF2A7250-25-10,7/14/2025,13648046,1er45,Standard,5f0a37f4,0,288,10,,MT CY,288,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+455dbdf1,KAI-LWF2A1982-25-9,7/14/2025,13648046,1er45,Standard,173a6cd5,0,288,9,,MT CY,288,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+cddfb8d8,KAI-PHC2A5485-25-12,7/14/2025,13648046,1er45,Standard,f2865de3,0,288,12,,MT CY,288,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+de188238,KAI-LWF2A5829-25-9,7/14/2025,13648046,1er45,Standard,fce62f5c,0,288,9,,MT CY,288,,0,0,Mon Jul 28 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+afbf99e4,KAI-THF1A5176-25-2,7/16/2025,13648046,042f2617,Standard,b6dabb44,230,350,2,,MT CY,120,,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+39fd4382,HS-LH2A6322-25-5,7/16/2025,a0dd8fab,1er45,Premium,ef854580,240,420,5,,MT CNF,180,,0,5,
+c7063d33,HS-LF2A9720-25-5,7/16/2025,a0dd8fab,1er45,Standard,451d7808,0,320,5,,MT CNF,320,,0,5,
+c09eef81,HS-NM2A5207-25-8,7/16/2025,a0dd8fab,1er45,Low Premium,f797886e,0,350,8,,MT CNF,350,,0,8,
+06dabd3c,HS-LF2A1048-25-5,7/16/2025,a0dd8fab,1er45,Standard,d0ea8d75,0,320,5,,MT CNF,320,,0,5,
+2218ccf0,-JW1A7616-25-10,7/17/2025,528d4124,1er45,Supreme,8c86b722,0,430,10,,MT CNF,430,,0,10,
+c0aada88,HS-LH1TM3678-25-12,7/18/2025,a0dd8fab,2ft78,Premium,a4d806fe,365,600,12,,MT CNF,235,24 Single press containers,0,12,
+53360658,KT-JW1A4604-25-6,7/18/2025,bf15db76,1er45,Supreme,d5aeedaf,0,430,6,,MT CNF,430,,0,6,
+6e21302b,AT-CAG1A1476-25-8,7/18/2025,bd5f518c,1er45,Economy,daddd5d5,0,305,8,,MT CNF,305,,0,8,
+e1ffeec7,BXN-LF2A9720-25-6,7/18/2025,ec6ffd55,1er45,Standard,451d7808,0,305,6,,MT CNF,305,,0,6,
+8ef765ee,RR-GR1A5021-25-,7/18/2025,a3899f25,1er45,Dairy,ee333917,196,205,,250,Delivered,9,,0,0,
+a693597d,DBD-DSA2A4696-25-,7/18/2025,599ef160,1er45,Dairy,8db40e5a,185,200,,250,Delivered,15,,0,0,
+776cb11f,KD-PHC1A1009-25-,7/19/2025,1f90e62a,1er45,Dairy,40009643,188,193,,269,Delivered,5,,0,0,
+253d2702,STC-LF1A5105-25-20,7/22/2025,22123edd,1er45,Economy,4c553e6f,165,245,20,,ST CY,80,Japan Econ. Sold for summer shipment,0,12,
+b217a6ed,HTF-VF1A2594-25-10,7/23/2025,8b1b2849,1er45,Premium,9441163c,210,395,10,,MT CNF,185,,0,10,
+dc753eb6,HTF-JW1A6526-25-15,7/23/2025,8b1b2849,1er45,Supreme,4da598b4,0,425,15,,MT CNF,425,,0,15,
+79bafa23,HTF-JW1A1234-25-20,7/23/2025,8b1b2849,1er45,Supreme,774fceea,0,425,20,,MT CNF,425,,0,20,
+92ae40a3,HTF-JW1A7616-25-5,7/23/2025,8b1b2849,1er45,Supreme,8c86b722,0,425,10,,MT CNF,425,,0,10,
+830a35a4,KTZ-JW1A7616-25-,7/23/2025,7692e9db,1er45,Supreme,8c86b722,0,430,14,,MT CNF,430,,0,14,
+51e010bc,-JW1A6526-25-10,7/23/2025,8df9e01c,1er45,Supreme,4da598b4,0,430,10,,MT CNF,430,,0,10,
+26a25506,-JW1A1234-25-10,7/23/2025,8df9e01c,1er45,Supreme,774fceea,0,430,10,,MT CNF,430,,0,10,
+40bb54dc,-JW1A4604-25-10,7/23/2025,8df9e01c,1er45,Supreme,d5aeedaf,0,430,10,,MT CNF,430,,0,10,
+ce9848fe,YT-BRF-1-A-8853-SPOT-2,7/25/2025,831fe2cd,1er45,Premium,27c85b91,0,,2,,,0,2nd Prem.,0,0,Fri Aug 01 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+910b6675,STC-JW-2-A-6185-24-35,7/25/2025,22123edd,1er45,Supreme,a6480e4d,238,322,35,,ST CY,84,China Supreme,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+fcc11f52,STC-MFF1A6678-25-25,7/25/2025,22123edd,1er45,Premium,a82c5c9c,200,280,25,,ST CY,80,China Premium,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+82de2081,HTF-LF1A8252-25-5,7/28/2025,8b1b2849,1er45,Standard,a9efec6a,0,312,5,,MT CNF,312,,0,5,
+29b1a013,CAS-TD2A1349-25-6,7/28/2025,93657c00,1er45,Premium,38347bdb,0,421,6,,MT CNF,421,,0,6,
+ba0face4,CAS-TD2A3466-25-8,7/28/2025,93657c00,1er45,Premium,fdae5d8b,0,421,8,,MT CNF,421,,0,8,
+fd370831,HS-JW1TM2227-25-8,7/28/2025,a0dd8fab,2ft78,Premium,9de3743e,0,465,8,,MT CNF,465,,0,8,
+3ae40631,AT-NM1A3937-25-11,7/28/2025,bd5f518c,1er45,Economy,84013eb7,170,305,11,,MT CNF,135,,0,11,
+f5aedc64,AT-ME1A3094-25-10,7/28/2025,bd5f518c,1er45,Economy,42910ad7,0,305,10,,MT CNF,305,,0,10,
+3b18b53d,-GLW1A9533-25-25,7/28/2025,8df9e01c,1er45,Premium,ccbb6c25,0,355,25,,MT CY,355,,0,25,
+e4b80659,-MFF1A8980-25-25,7/28/2025,8df9e01c,1er45,Premium,ea3e6e10,0,355,25,,MT CY,355,,0,25,
+fa6764ab,TKD-LF2A4568-25-10,7/28/2025,fa8bc308,1er45,Premium,4bc9dd51,200,365,10,,MT CNF,165,,0,10,
+a020d017,CAS-TD1TM3363-25-10,7/28/2025,93657c00,2ft78,Premium,602eede6,348,545,10,,MT CNF,197,,0,10,
+01e8ce7f,CAS-LH-4-A-9358-24-15,7/28/2025,93657c00,1er45,Premium,2a0952ac,235,406,15,,MT CNF,171,,0,13,
+e68122a4,CAS-LH-4-A-4455-24-2,7/28/2025,93657c00,1er45,Premium,1631e3a4,0,406,2,,MT CNF,406,,0,2,
+45906b69,CAS-TD2A3066-25-14,7/28/2025,93657c00,1er45,Premium,43eaa41f,0,421,14,,MT CNF,421,,0,14,
+25d38536,CAS-LH2A6322-25-6,7/28/2025,93657c00,1er45,Premium,ef854580,240,421,6,,MT CNF,181,,0,6,
+88d35ea7,KT-JW-2-A-3245-24-2,7/31/2025,bf15db76,1er45,Supreme,a09874e7,243,,4,,MT CNF,-243,Added 4 fcl to old crop contract,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+09a7ce92,-TD2A3758-25-10,7/31/2025,b5353f7e,1er45,Premium,84f19f44,0,421,10,,MT CNF,421,,0,10,
+3e4de03d,-TD2A3466-25-6,7/31/2025,b5353f7e,1er45,Premium,fdae5d8b,0,421,6,,MT CNF,421,,0,6,
+c42ca1e3,-LH2A3608-25-5,7/31/2025,b5353f7e,1er45,Premium,ecedf570,240,421,5,,,181,,0,5,
+c1cc222e,YT-LF2A4638-25-2,8/1/2025,831fe2cd,1er45,Premium,7fd82257,170,0,3,,MT CNF,-170,Spot Sale,0,0,Fri Sep 19 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+7d8b49bf,KAI-GLW2A5288-25-12,8/1/2025,13648046,1er45,Standard,23378d49,0,289,12,,MT CY,289,,0,12,
+1df1bb26,KAI-GLW2A8718-25-20,8/1/2025,13648046,1er45,Standard,35b96fa1,0,289,20,,MT CY,289,,0,20,
+a8d6d135,KAI-FKF2A3020-25-15,8/1/2025,13648046,1er45,Standard,408b2879,0,289,15,,MT CY,289,,0,15,
+902adf27,KAI-LWF2A1498-25-13,8/1/2025,13648046,1er45,Standard,ca129a79,0,289,13,,MT CY,289,,0,13,
+b584656f,STC-DM1A3453-25-4,8/2/2025,22123edd,1er45,Supreme,a6480e4d,238,350,6,,STCY,112,YC Material 2025 Crop Sales,0,2,
+25df6c58,NGT-LF2A5282-25-22,8/7/2025,07a85bc4,1er45,Standard,966b61e2,170,320,22,,MT CNF,150,,0,20,
+98c89899,CAS-CN1TM8871-25-9,8/7/2025,93657c00,2ft78,#1,57c7e8e6,213,405,9,,MT CNF,192,,0,9,
+2c37cc81,AT-GR1A8762-25-9,8/7/2025,bd5f518c,1er45,Premium,232d99c2,0,385,9,,MT CNF,385,,0,9,
+124072ab,AT-LF1A3321-25-7,8/7/2025,bd5f518c,1er45,Standard,7c96f806,170,320,7,,MT CNF,150,,0,7,
+f99a8194,-JM1A5061-25-10,8/7/2025,8df9e01c,1er45,Supreme,52de0eeb,238,430,10,,MT CNF ($415 MT CY),192,,0,10,
+1835b98d,-JW1A7616-25-10,8/7/2025,8df9e01c,1er45,Supreme,8c86b722,0,430,10,,MT CNF ($415 MT CY),430,,0,10,
+47112f85,KWTW-JW1A6526-25-4,8/7/2025,587a57dd,1er45,Supreme,4da598b4,0,405,4,,MT CY,405,,0,4,
+91af34c2,KWTW-JW1A1234-25-9,8/7/2025,587a57dd,1er45,Supreme,774fceea,0,405,9,,MT CY,405,,0,9,
+3a0b495c,KWTW-JW1A4604-25-7,8/7/2025,587a57dd,1er45,Supreme,d5aeedaf,0,405,7,,MT CY,405,,0,7,
+7bd5a948,KWTW-JW1A1311-25-5,8/7/2025,587a57dd,1er45,Supreme,b7a09839,0,405,5,,MT CY,405,,0,5,
+3d966bd4,KWTW-JW1A8201-25-14,8/7/2025,587a57dd,1er45,Supreme,070efe9a,0,405,14,,MT CY,405,,0,14,
+cf9716fe,KWTW-JM1A5061-25-5,8/7/2025,587a57dd,1er45,Supreme,52de0eeb,238,405,5,,MT CY,167,,0,5,
+6a6d397e,KWTW-JM1A8798-25-10,8/7/2025,587a57dd,1er45,Supreme,7a19ff21,238,405,10,,MT CY,167,,0,10,
+dc0d5815,KWTW-KH1A5767-25-15,8/7/2025,587a57dd,1er45,Supreme,04486abc,0,405,15,,MT CY,405,,0,15,
+5022ea9c,STC-TD1A8196-25-6,8/7/2025,22123edd,1er45,Standard,f19f4f80,200,0,6,,ST CY,-200,Prompt Shipment,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+1f46e523,STC-JW1TC4557-25-0,8/7/2025,22123edd,f95a8df4,Premium,34c87ea5,0,255,0,,ST CY,255,,0,0,
+a947211a,STC-JW1A4604-25-0,8/7/2025,22123edd,1er45,Supreme,d5aeedaf,0,345,7,,ST CY,345,"Pedro
+Price is $345 ST CY through end of Dec 2025 then price is TBD
+
+Was bought as ""JM"" 1A4606",0,4,
+2bf4605c,CAS-LH-3-A-6001-24-3,8/8/2025,93657c00,1er45,Low Premium,37b5f55d,0,386,7,,MT CNF,386,,0,7,
+ac94b883,KTZ-JM1A8798-25-5,8/8/2025,7692e9db,1er45,Supreme,7a19ff21,238,430,5,,MT CNF,192,,0,5,
+8a7c2cf4,STC-BRF-1-A-8853-SPOT-5,8/8/2025,22123edd,1er45,Standard,27c85b91,0,0,5,,ST CY,0,1/2 cut China STD,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+4f1de677,STC-DM1A3453-25-5,8/9/2025,22123edd,1er45,Supreme,a6480e4d,238,345,5,,ST CY,107,"Pedro
+Price is $345 ST CY through end of Dec 2025 then price is TBD",0,5,
+,,,,,,,,,,,,,,,,
+ab481160,STC-JM1A5061-25-,8/9/2025,22123edd,1er45,Supreme,52de0eeb,0,345,14,,STCY,345,"Pedro
+Price is $345 ST CY through end of Dec 2025 then price is TBD",0,14,
+ae16e632,STC-JW1A1311-25-16,8/9/2025,22123edd,1er45,Supreme,b7a09839,0,345,16,,STCY,345,"Pedro
+Price is $345 ST CY through end of Dec 2025 then price is TBD",0,16,
+328ea862,STC-JW1A6526-25-23,8/9/2025,22123edd,1er45,Supreme,4da598b4,0,345,23,,STCY,345,"Pedro
+Price is $345 ST CY through end of Dec 2025 then price is TBD",0,23,
+49ea5eae,STC-JW1A1234-25-22,8/9/2025,22123edd,1er45,Supreme,774fceea,0,345,22,,STCY,345,"Pedro
+Price is $345 ST CY through end of Dec 2025 then price is TBD",0,22,
+,,,,,,,,,,,,,,,,
+faab1784,CAS-JW1A2905-25-45,8/9/2025,93657c00,1er45,Supreme,4da598b4,0,430,10,,MT CNF,430,,0,10,
+a8779a9e,MTS-JW1TM2227-25-4,8/11/2025,6df201f2,2ft78,Premium,9de3743e,0,460,8,,MT CNF,460,,0,8,
+44c85795,MTS-DDG2A7193-25-6,8/11/2025,6df201f2,1er45,Premium,1df299ad,0,365,6,,MT CNF,365,,0,6,
+7210dc63,RR-BRAF3A4591-25-,8/13/2025,a3899f25,1er45,Dairy,aa7701d1,218,225,,500,delivered,7,,0,0,
+f4c0b9e4,NFI-LSR1TM1454-25-15,8/19/2025,05f7157d,2ft78,Low Premium,8ed18ffd,240,435,15,,MTCNF,195,,0,15,
+ca7ff80a,-LWF3A6138-25-10,8/20/2025,8df9e01c,1er45,Standard,a9958d23,0,300,10,,MT CY,300,,0,10,
+0b392de4,STC-DCC1TG3810-25-2,8/21/2025,22123edd,7c1b7520,Premium,d5185f35,200,290,2,,ST CY,90,,0,2,
+4adc521e,TNT-DCC1TG3810-25-2,8/21/2025,05808b59,7c1b7520,Premium,d5185f35,200,290,3,,Pressed FOB GFI,90,,0,3,
+e750dd93,HTF-JW1A8201-25-14,8/21/2025,8b1b2849,1er45,Supreme,070efe9a,0,425,16,,MT CNF,425,,0,16,
+26578a3d,-DM1A9782-25-3,8/22/2025,587a57dd,1er45,Premium,5f50766b,48,380,3,,MT CY,332,Trial 3 FCL Shippment,0,0,
+7f8792f1,AT-DCC2A6528-25-7,8/22/2025,bd5f518c,1er45,Standard,32b9163a,187,320,7,,MT CNF,133,,0,7,
+57834254,AT-DDG1A3912-25-10,8/22/2025,bd5f518c,1er45,Low Premium,dba797f5,0,345,10,,MT CNF,345,,0,10,
+7e0e308e,CAS-JM1A5061-25-15,8/22/2025,93657c00,1er45,Supreme,52de0eeb,0,430,9,,MT CNF,430,,0,9,
+9b2283fe,CAS-JW1A4604-25-15,8/22/2025,93657c00,1er45,Supreme,d5aeedaf,0,430,15,,MT CNF,430,,0,15,
+9132fea6,HV-QM3OG2971-25-,8/26/2025,42dd2076,e269f397,Premium,b3b3e5d4,115,185,,60,,70,,0,0,
+db3bf6f9,DBD-LDL3A8141-25-,8/26/2025,599ef160,1er45,Dairy,0ebbdc83,0,200,,650,,200,,0,0,
+f0557c90,HTF-KB2A1660-25-9,8/26/2025,8b1b2849,1er45,Standard,7316dc18,0,316,9,,MT CNF,316,,0,9,
+35fa312c,KT-JW2A4887-25-16,8/26/2025,bf15db76,1er45,Supreme,072bc2f2,0,415,16,,MT CNF,415,,0,16,
+d503a9c9,KT-JW2A2754-25-8,8/26/2025,bf15db76,1er45,Supreme,284f8434,0,415,8,,MT CNF,415,,0,8,
+12139fc0,STC-KH1A5767-25-3,8/27/2025,22123edd,1er45,Supreme,04486abc,253,345,3,,ST CY,92,,0,0,Thu Sep 04 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+db50ad6b,YT-BRF-1-A-8853-SPOT-3,8/27/2025,831fe2cd,1er45,Export ,27c85b91,0,0,3,,,0,"1 x PM 1st
+2 x STD 1st",0,0,Fri Sep 19 2025 00:00:00 GMT-0700 (Pacific Daylight Time)
+4a746f9a,STC-JW1TC5298-25-,8/27/2025,22123edd,f95a8df4,Standard,775e4cca,123,215,,,ST CY,92,,0,-9,
+57c5845a,HTF-JW2A9762-25-10,8/27/2025,8b1b2849,1er45,Supreme,5176b8f0,0,415,20,,MT CNF,415,,0,20,
+37d707b3,HTF-JW2A9122-25-5,8/29/2025,8b1b2849,1er45,Supreme,524bf88b,0,415,5,,MT CNF,415,,0,5,
+96f9cbbd,HS-CN1TM5967-25-4,8/29/2025,a0dd8fab,2ft78,Premium,beeaf69b,288,465,4,,MT CNF,177,,0,4,
+12501f21,HS-JW2A9122-25-15,8/29/2025,a0dd8fab,1er45,Supreme,524bf88b,0,415,15,,MT CNF,415,,0,15,
+27476b88,P5-LWF3A2626-25-,8/29/2025,63d4eef6,1er45,Feeder,54080ef1,0,150,,1700,Delivered,150,,0,0,
+053458ae,GS-RF2A7880-25-9,9/3/2025,19942fbd,1er45,Premium,51fc5cdc,0,430,9,,MT CNF,430,,0,9,
+6bda1092,GS-RF2A8016-25-6,9/3/2025,19942fbd,1er45,Premium,b7f9b4dd,0,430,6,,MT CNF,430,,0,6,
+df478f09,KT-LF3A9243-25-9,9/3/2025,bf15db76,1er45,Standard,d889a86d,0,310,9,,MT CNF,310,,0,9,
+480e4eed,KT-LF3A2621-25-9,9/3/2025,bf15db76,1er45,Standard,8d8b254b,0,310,9,,MT CNF,310,,0,9,
+24bf2345,KT-LF3A3673-25-8,9/3/2025,bf15db76,1er45,Standard,8ab7089c,0,310,8,,MT CNF,310,,0,8,
+34219773,KT-LF3A7894-25-11,9/3/2025,bf15db76,1er45,Standard,2e1caccb,0,310,11,,MT CNF,310,,0,11,
+37b41556,KT-KB3A3889-25-7,9/3/2025,bf15db76,1er45,Standard,9d7493e7,0,310,7,,MT CNF,310,,0,7,
+33f51c0b,KT-GLW3A7413-25-8,9/3/2025,bf15db76,1er45,Standard,f6220313,0,310,8,,MT CNF,310,,0,8,
+c17ccb12,AT-DM1A9782-25-0,9/3/2025,bd5f518c,1er45,Premium,5f50766b,48,380,0,,MT CNF,332,Trial Shipment,0,0,
+5eaa701c,KAI-ST3A5237-25-15,9/11/2025,13648046,1er45,Standard,ff9ec824,0,287,15,,MT CY,287,,0,15,
+81236032,KAI-ST3A6942-25-15,9/11/2025,13648046,1er45,Standard,4414574c,175,287,15,,MT CY,112,,0,15,
+21dc081f,KAI-LWF2A3770-25-8,9/11/2025,13648046,1er45,Standard,09a8c29e,0,287,8,,MT CY,287,,0,8,
+33d50efb,KAI-BVF2A1741-25-18,9/11/2025,13648046,1er45,Premium,ef9c4656,0,305,18,,MT CY,305,,0,18,
+006e9d6d,CAS-TD2A9186-25-3,9/15/2025,93657c00,1er45,Premium,6211fca9,238,421,3,,MT CNF,183,,0,3,
+e5766909,CAS-JW2A7071-25-9,9/15/2025,93657c00,1er45,Supreme,b0794588,0,415,9,,MT CNF,415,,0,9,
+5017f4ac,AT-ZF1A5168-25-22,9/15/2025,bd5f518c,1er45,Premium,7e8940c3,200,385,22,,MT CNF,185,,0,22,
+05af757f,AT-NM1A1120-25-11,9/15/2025,bd5f518c,1er45,Low Premium,b4718222,0,335,11,,MT CNF,335,,0,11,
+fec7169a,AT-AFM1A7313-25-11,9/15/2025,bd5f518c,1er45,Low Premium,bc259a98,0,335,11,,MT CNF,335,,0,11,
+ba048787,AT-AFM1A7400-25-23,9/15/2025,bd5f518c,1er45,Low Premium,c728d748,0,335,23,,MT CNF,335,,0,23,
+34cb730a,AT-VF1A2594-25-10,9/15/2025,bd5f518c,1er45,Supreme,9441163c,210,395,10,,MT CNF,185,,0,10,
+7c0a5ac6,AT-LF3A9243-25-9,9/15/2025,bd5f518c,1er45,Standard,d889a86d,0,320,9,,MT CNF,320,,0,9,
+562616d5,AT-RAG2A6584-25-18,9/15/2025,bd5f518c,1er45,Standard,662efc2a,170,320,18,,MT CNF,150,,0,18,
+4045ead6,AT-LF3A3673-25-7,9/15/2025,bd5f518c,1er45,Standard,8ab7089c,0,320,7,,MT CNF,320,,0,7,
+96234deb,AT-LSR1TM1454-25-6,9/15/2025,bd5f518c,2ft78,Low Premium,8ed18ffd,240,430,6,,MT CNF,190,,0,6,
+acf5385e,KTZ-JW2A7071-25-10,9/15/2025,7692e9db,1er45,Supreme,b0794588,0,415,10,,MT CNF,415,,0,10,
+06b6e882,KTZ-JW2A9762-25-18,9/15/2025,7692e9db,1er45,Supreme,5176b8f0,0,415,18,,MT CNF,415,,0,18,
+de475142,KTZ-KH2A6032-25-6,9/15/2025,7692e9db,1er45,Supreme,e532d26b,0,415,6,,MT CNF,415,,0,6,
+39cc1dc3,KTZ-KH2A1694-25-6,9/15/2025,7692e9db,1er45,Supreme,bb512740,0,415,6,,MT CNF,415,,0,6,
+9a3f9cfc,STC-MRI2TM2748-25-7,9/18/2025,22123edd,2ft78,Low Premium,bc5cc66e,0,342,7,,ST CY,342,,0,7,
+a467fbed,STC-MRI2TM2748-25-0.5,9/18/2025,22123edd,2ft78,Low Premium,bc5cc66e,0,405,0.5,,ST CY,405,Brunei. 20F,0,1,
+2b13e5b3,CAS-DCC1TM5006-25-2,9/18/2025,93657c00,2ft78,#1,7ed9e4ee,0,359,2,,MT CY,359,,0,2,
+a4c32f05,AT-MRI2TM6439-25-2,9/18/2025,bd5f518c,2ft78,#1,4285346f,0,360,2,,MT CNF,360,,0,2,
+6d9a0f07,AT-MRI2TM7996-25-10,9/18/2025,bd5f518c,2ft78,Low Premium,68dfc1ef,0,405,10,,MT CNF,405,,0,10,
+69c984dd,KTZ-JW1A4604-25-5,9/18/2025,7692e9db,1er45,Supreme,d5aeedaf,0,430,5,,MT CNF,430,,0,5,
+f6b6a7b2,TKD-LF2A6451-25-10,9/18/2025,fa8bc308,1er45,Premium,978fce24,200,365,10,,MT CNF,165,,0,10,
+21aaf9ad,AT-HDF2A2761-25-12,9/19/2025,bd5f518c,1er45,Premium,fee4e6d0,0,375,12,,MT CNF,375,,0,12,
+ce56f3bd,AT-LF2A1048-25-3,9/19/2025,bd5f518c,1er45,Standard,d0ea8d75,170,320,3,,MT CNF,150,,0,3,
+4025780d,AT-VF2A7188-25-7,9/19/2025,bd5f518c,1er45,Premium,e739db23,190,360,7,,MT CNF,170,,0,7,
+df8f1dcc,AT-NM3A6282-25-6,9/19/2025,bd5f518c,1er45,Low Premium,2f9d6e28,0,335,6,,MT CNF,335,,0,6,
+ab18db72,AT-VF3A3984-25-7,9/19/2025,bd5f518c,1er45,Premium,9a6e2e18,190,360,7,,MT CNF,170,,0,7,
+4d98cab6,AT-VF1A4164-25-5,9/19/2025,bd5f518c,1er45,Premium,fa3d6854,210,375,5,,MT CNF,165,,0,5,
+44850606,AT-GLW1A4391-25-15,9/19/2025,bd5f518c,1er45,Premium,20856369,210,370,15,,MT CNF,160,,0,15,
+04f41d4e,CAS-TD3A3368-25-8,9/24/2025,93657c00,1er45,Premium,bba7167b,0,421,8,,MT CNF,421,,0,8,
+3a79f63c,CAS-LF4A1873-25-7,9/24/2025,93657c00,1er45,Premium,3645790b,240,421,7,,MT CNF,181,,0,7,
+ab3e8509,--332,9/24/2025,57788cd5,3y7u8,Premium,ddd3a407,0,4,4,2,,4,,5,4,

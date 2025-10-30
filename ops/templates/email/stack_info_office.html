@@ -1,0 +1,164 @@
+<!-- ops\templates\email\stack_info_office.html -->
+
+<!DOCTYPE html>
+<html>
+  <body style="margin:0;padding:0;background:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;color:#111;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="padding:16px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="720" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;">
+            <!-- Header -->
+            <tr>
+              <td style="padding:16px 20px;border-bottom:1px solid #e5e7eb;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="vertical-align:middle;">
+                      <div style="font-size:12px;color:#6b7280;margin-bottom:4px;">For Office Use</div>
+                      <h1 style="margin:0;font-size:18px;line-height:1.25;">
+                        Stack {{ stack.stack_number|default:stack.id }}
+                      </h1>
+                      {% if stack.status %}
+                      <div style="margin-top:4px;font-size:12px;color:#374151;">
+                        Status: {{ stack.get_status_display|default:stack.status }}
+                      </div>
+                      {% endif %}
+                    </td>
+                    <td align="right" style="vertical-align:middle;">
+                      <a href="{{ site_url }}" target="_blank" style="text-decoration:none;border:0;">
+                        <img
+                          src="{{ logo_url }}"
+                          alt="Stactive"
+                          width="40"
+                          height="40"
+                          style="display:block;border:0;outline:none;text-decoration:none;border-radius:8px;height:40px;width:40px;"
+                        />
+                      </a>
+                      <div style="font-size:11px;color:#6b7280;margin-top:6px;text-align:right;">
+                        {{ generated_at }}
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Action links -->
+            <tr>
+              <td style="padding:12px 20px;border-bottom:1px solid #e5e7eb;">
+                <table role="presentation" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="padding-right:10px;">
+                      <a href="{{ stack_url }}" style="display:inline-block;background:#111;color:#fff;padding:8px 12px;border-radius:6px;text-decoration:none;font-size:13px;">Open in Stactive</a>
+                    </td>
+                    <td>
+                      {% if images_url %}
+                      <a href="{{ images_url }}" style="display:inline-block;background:#2563eb;color:#fff;padding:8px 12px;border-radius:6px;text-decoration:none;font-size:13px;">View Images</a>
+                      {% endif %}
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Details table -->
+            <tr>
+              <td style="padding:0 20px 20px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;line-height:1.6;border-collapse:collapse;">
+                  <tr>
+                    <td width="28%" style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Farmer</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.farmer.name|default:stack.farmer_key|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Stack Number</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.stack_number|default:stack.id }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Product</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.product.name|default:stack.product_key|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Field</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.field_name|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Cutting</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.cutting|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Grade</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.grade|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Cut Year</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.cut_year|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Tarp Details</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.tarp_details|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Bale Type</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.bale_type|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Bale Count</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.bale_count|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Est. ABW (lb)</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{{ stack.est_abw|floatformat:2 }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Stack Tonnage</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">
+                      {% if tonnage %}{{ tonnage|floatformat:2 }} tons{% else %}—{% endif %}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Price</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{% if stack.price %}${{ stack.price|floatformat:2 }}{% else %}—{% endif %}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Stack Freight</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">{% if stack.stack_freight %}${{ stack.stack_freight|floatformat:2 }}{% else %}—{% endif %}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Test Document</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">
+                      {% if test_doc_url %}
+                        <a href="{{ test_doc_url }}" style="color:#2563eb;text-decoration:none;">Open</a>
+                      {% else %}—{% endif %}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;color:#6b7280;">Images Page</td>
+                    <td style="padding:8px;border-bottom:1px solid #f3f4f6;">
+                      {% if images_url %}
+                        <a href="{{ images_url }}" style="color:#2563eb;text-decoration:none;">{{ images_url }}</a>
+                      {% else %}—{% endif %}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:8px;color:#6b7280;">Google Maps</td>
+                    <td style="padding:8px;">
+                      {% if stack.google_maps_url %}
+                        <a href="{{ stack.google_maps_url }}" style="color:#2563eb;text-decoration:none;">Open</a>
+                      {% else %}—{% endif %}
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td style="padding:12px 20px;border-top:1px solid #e5e7eb;color:#6b7280;font-size:12px;">
+                Sent by Stactive • Stack ID {{ stack.id }}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

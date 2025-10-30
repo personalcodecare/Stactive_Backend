@@ -1,0 +1,110 @@
+<!-- ops/templates/email/stack_info.html -->
+<!DOCTYPE html>
+<html>
+  <body style="margin:0;padding:0;background:#f6f8fb;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;color:#111;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="640" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;">
+            <!-- Header -->
+            <tr>
+              <td style="padding:20px 24px;border-bottom:1px solid #e5e7eb;">
+                <!-- Use a layout table for reliable email client rendering -->
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="vertical-align:middle;">
+                      <h1 style="margin:0;font-size:18px;line-height:1.25;">Stack # {{ stack.stack_number|default:stack.id }}</h1>
+                      {% if stack.status %}
+                      <p style="margin:6px 0 0;font-size:12px;color:#6b7280;">Status: {{ stack.status }}</p>
+                      {% endif %}
+                    </td>
+                    <td align="right" style="vertical-align:middle;">
+                      <a href="{{ site_url }}" target="_blank" style="text-decoration:none;border:0;">
+                        <img
+                          src="{{ logo_url }}"
+                          alt="Stactive"
+                          width="40"
+                          height="40"
+                          style="display:block;border:0;outline:none;text-decoration:none;border-radius:8px;height:40px;width:40px;"
+                        />
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Summary line -->
+            <tr>
+              <td style="padding:18px 24px;">
+                <div style="font-size:14px;line-height:1.6;">
+                  <strong>Grade:</strong> {{ stack.grade|default:"—" }}
+                  &nbsp;&nbsp;&nbsp;
+                  <strong>Product:</strong> {% if stack.product %}{{ stack.product }}{% elif stack.product_key %}{{ stack.product_key }}{% else %}—{% endif %}
+                  &nbsp;&nbsp;&nbsp;
+                  <strong>Cutting:</strong> {{ stack.cutting|default:"—" }}
+                  &nbsp;&nbsp;&nbsp;
+                  <strong>Bale Type:</strong> {{ stack.bale_type|default:"—" }}
+                </div>
+              </td>
+            </tr>
+
+            <!-- Links -->
+            <tr>
+              <td style="padding:0 24px 8px;">
+                <div style="font-size:14px;line-height:1.8;">
+                  <div>
+                    <strong>Test Document:</strong><br/>
+                    {% if test_doc_url %}
+                      <a href="{{ test_doc_url }}" style="color:#2563eb;text-decoration:none;">{{ test_doc_url }}</a>
+                    {% else %}
+                      <span style="color:#6b7280;">—</span>
+                    {% endif %}
+                  </div>
+
+      <div style="margin-top:10px;">
+        <strong>Images Link:</strong><br/>
+        {% if images_url %}
+          <a href="{{ images_url }}" style="color:#2563eb;text-decoration:none;">{{ images_url }}</a>
+        {% else %}
+          <span style="color:#6b7280;">—</span>
+        {% endif %}
+      </div>                </div>
+              </td>
+            </tr>
+
+            <!-- Images grid -->
+            {% if image_urls and image_urls|length > 0 %}
+            <tr>
+              <td style="padding:12px 24px 24px;">
+                <div style="font-size:14px;margin-bottom:8px;"><strong>Images</strong></div>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                  {% for url in image_urls %}
+                    {% if forloop.first or forloop.counter0|divisibleby:"3" %}<tr>{% endif %}
+                      <td align="center" valign="top" style="padding:6px;">
+                        <a href="{{ url }}" target="_blank" style="display:inline-block;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;">
+                          <img src="{{ url }}" alt="Stack image {{ forloop.counter }}" width="180" style="display:block;width:180px;height:auto;border:0;outline:none;">
+                        </a>
+                      </td>
+                    {% if forloop.counter|divisibleby:"3" or forloop.last %}</tr>{% endif %}
+                  {% endfor %}
+                </table>
+                <div style="font-size:12px;color:#6b7280;margin-top:6px;">
+                  (Images must be accessible via public or signed URLs for email clients to load them.)
+                </div>
+              </td>
+            </tr>
+            {% endif %}
+
+            <!-- Footer -->
+            <tr>
+              <td style="padding:14px 24px;border-top:1px solid #e5e7eb;color:#6b7280;font-size:12px;">
+                Sent by Stactive • Stack ID {{ stack.id }}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
